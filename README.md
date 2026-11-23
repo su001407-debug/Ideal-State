@@ -664,7 +664,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
                 現場本體影像拍攝 / 選取照片 (選填 CAMERA / PHOTO)
               </span>
               <span class="block text-[10px] text-gray-500 font-sans leading-relaxed">
-                點擊下方按鈕可拍照或從相簿選取照片，系統將自動套用黑白灰階與微調曝光，並可切換隱私模糊保護
+                不一定要拍攝臉部
               </span>
             </div>
 
@@ -1041,7 +1041,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
       </div>
 
-      <div class="bg-gray-950/90 rounded-lg p-5 sm:p-6 border border-gray-800/80 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 font-mono">
+      <div id="detail-signature-section" class="bg-gray-950/90 rounded-lg p-5 sm:p-6 border border-gray-800/80 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 font-mono">
         <div>
           <span class="text-[10px] text-emerald-400 tracking-widest block mb-1">
             OFFICIAL SIGNATURE / 官方授權簽署紀錄
@@ -1088,7 +1088,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            01. 假期罪惡
+            01. 假期的罪惡感
           </h3>
 
           <p class="text-gray-400">
@@ -1104,7 +1104,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
           </h3>
 
           <p class="text-gray-400">
-            對我而言，創作原本是一種創造價值與實現自我的方式。然而在過往的經驗中，當我沒有持續創作或完成任何事情時，便極易陷入生產力恐慌。為了進一步探討這種焦慮，我邀請了另外三位與我有類似經驗的人共同參與這件作品：既然創作對我來說是一種創造價值的行為，那麼，我是否能「生產一件代替我們休息、只是在呼吸而沒有實際產出的作品」？我試圖透過這樣的矛盾，讓作品暫時代替我們完成一次真正的「休息」。它不需要完成任何事情，也不以產出任何結果為目的，只是不斷地呼吸，將原本被我視為缺乏價值的空白時間，轉化為作品本身的一部分。
+            對我而言，創作原本是一種創造價值與實現自我的方式。然而在過往的經驗中，當我沒有持續創作或完成任何事情時，便極易陷入生產力恐慌。為了進一步探討這種焦慮，我邀請了另外三位與我有類似經驗的人共同參與這件作品：既然創作對我來說是一種創造價值的行為，那麼，我們是否能「生產一件代替我們休息、只是在呼吸而沒有實際產出的作品」？我試圖透過這樣的矛盾，讓作品暫時代替我們完成一次真正的「休息」。它不需要完成任何事情，也不以產出任何結果為目的，只是不斷地呼吸，將原本被我視為缺乏價值的空白時間，轉化為作品本身的一部分。
           </p>
 
         </section>
@@ -1112,11 +1112,11 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            03. 外包與邀請
+            03. 邀請與裝置代理
           </h3>
 
           <p class="text-gray-400">
-            為了替更多同樣無法安心放空的人承接這份焦慮，我將這套機制發展成一項「為別人外包休息」的代理系統，並邀請另外三位參與者加入。作品由四件臉部雕塑組成，為了將「呼吸」視覺化，我採用氣動裝置搭配塑膠薄膜包裹雕塑，利用裝置抽氣與放氣的特性，模擬人頭套著塑膠袋呼吸時的膨脹與收縮，進而製造雕塑正在呼吸的錯覺。這件作品所呈現的，正是為別人把「休息」做成外包的荒謬——因為我們四個人在現實裡都無法真正停下來，所以只能透過把自己的分身放進這套系統裡，製造一種「至少有東西在替我呼吸、替我浪費時間」的象徵性代償。正因為現實中永遠達不到，這個只會規律呼吸的代理裝置，才被我命名為《理想狀態》。
+            我邀請另外三位與我有相同經驗感受的人進入本次創作，作品由四件臉部雕塑組成，並將我與參與者的個人特徵（頭髮）剝離，僅留存五官結構。為了將「呼吸」視覺化，我採用氣動裝置搭配塑膠薄膜包裹雕塑，利用裝置抽氣與放氣的特性，模擬人頭套著塑膠袋呼吸時的膨脹與收縮，進而製造雕塑正在呼吸的錯覺。藉由這次的邀請參與，作品進一步延伸出四組系列檔案。這些檔案具體記錄了：本體與代理裝置的視覺對比、個案焦慮指數、自出生起算之生命累積總呼吸數估算，以及各自的「本體焦慮自白紀錄」，構成一份份完整的個人焦慮檔案與系統診斷報告。
           </p>
 
         </section>
@@ -1124,7 +1124,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            04. 現場參與
+            04. 現場觀眾的參與與延伸檔案
           </h3>
 
           <p class="text-gray-400">
@@ -2711,9 +2711,17 @@ function showDetail(id) {
     }
   }
 
+  const sigSection = document.getElementById('detail-signature-section');
   const sigImg = document.getElementById('detail-signature-img');
   const sigPlaceholder = document.getElementById('detail-signature-placeholder');
-  if (data.signatureUrl) {
+  if (sigSection) {
+    if (isVisitorCase) {
+      sigSection.classList.add('hidden');
+    } else {
+      sigSection.classList.remove('hidden');
+    }
+  }
+  if (!isVisitorCase && data.signatureUrl) {
     sigImg.classList.remove('hidden');
     sigPlaceholder.classList.add('hidden');
     bindResilientImage(sigImg, data.signatureUrl, {
