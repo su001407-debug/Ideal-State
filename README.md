@@ -416,23 +416,6 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   <!-- HEADER -->
   <header class="border-b border-gray-700/70 pb-8 mb-12">
 
-    <div class="flex flex-wrap items-center justify-between gap-3 mb-6 font-mono text-[10px] sm:text-xs tracking-[0.14em]">
-
-      <div class="flex items-center gap-2 text-emerald-400">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-        <span>
-          SYSTEM RUNNING
-          <span class="text-gray-600 mx-1">/</span>
-          CLINICAL ARCHIVE PORTAL
-        </span>
-      </div>
-
-      <span class="text-gray-500 tracking-[0.18em]">
-        ARCHIVE / 2026 / 001
-      </span>
-
-    </div>
-
     <div class="archive-header-main">
 
       <div class="archive-title-group">
@@ -483,7 +466,30 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </header>
 
   <!-- 首頁 -->
-  <main id="portal-view" class="space-y-14">
+  <main id="portal-view" class="space-y-12">
+
+    <!-- 現場觀眾無外框極簡指引（左右與垂直齊平對齊） -->
+    <section aria-label="現場觀展與參與指引" class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-2">
+
+      <div class="space-y-1.5 min-w-0 flex-1">
+        <div class="text-[10px] font-mono text-emerald-400 tracking-[0.18em]">
+          EXHIBITION BRIEFING / 現場觀展與參與指引
+        </div>
+        <p class="text-xs sm:text-sm text-gray-300 font-sans leading-relaxed">
+          無法忍受放空與沒有產出的罪惡感？本裝置透過氣動雕塑代替我們執行「純粹的呼吸」，將缺乏產出的空白時間合法化。你可以檢視 01–04 號委託人的焦慮診斷，或建立你的個人病例，將焦慮自白同步納入本展檔案庫。
+        </p>
+      </div>
+
+      <button
+        type="button"
+        onclick="scrollToVisitorForm()"
+        class="btn-neon w-full md:w-auto px-5 py-2.5 rounded text-xs font-mono inline-flex items-center justify-center gap-2 shrink-0 cursor-pointer"
+      >
+        <span>✎ 立即登錄我的病例</span>
+        <span>↓</span>
+      </button>
+
+    </section>
 
     <!-- 原始四位委託人檔案目錄 -->
     <section class="space-y-8">
@@ -570,10 +576,37 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
         <form id="visitor-case-form" class="space-y-5 font-mono text-xs w-full">
 
-          <div class="w-full">
-            <label for="visitor-statement" class="block text-[10px] text-emerald-400 font-bold mb-1.5">
+          <div class="w-full space-y-2">
+            <label for="visitor-statement" class="block text-[10px] text-emerald-400 font-bold">
               本體焦慮自白紀錄 (ANXIETY STATEMENT) * 必填
             </label>
+
+            <!-- 思考引導提示標籤（降低空白恐懼） -->
+            <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
+              <span class="text-gray-500">書寫靈感引導：</span>
+              <button
+                type="button"
+                onclick="insertPromptStarter('當我停下來沒有做任何事的時候，我腦中會出現的聲音是：')"
+                class="px-2 py-1 rounded bg-gray-900/90 hover:bg-gray-800 text-gray-300 border border-gray-800 transition-colors cursor-pointer font-sans"
+              >
+                + 停下來時的罪惡感
+              </button>
+              <button
+                type="button"
+                onclick="insertPromptStarter('看著別人都在往前走，只有我在原地休息時，我覺得：')"
+                class="px-2 py-1 rounded bg-gray-900/90 hover:bg-gray-800 text-gray-300 border border-gray-800 transition-colors cursor-pointer font-sans"
+              >
+                + 面對進度焦慮
+              </button>
+              <button
+                type="button"
+                onclick="insertPromptStarter('如果這顆呼吸雕塑能代替我休息，我最想交出去的壓力是：')"
+                class="px-2 py-1 rounded bg-gray-900/90 hover:bg-gray-800 text-gray-300 border border-gray-800 transition-colors cursor-pointer font-sans"
+              >
+                + 想交給裝置代勞的休息
+              </button>
+            </div>
+
             <textarea
               id="visitor-statement"
               rows="4"
@@ -1218,6 +1251,28 @@ function showToast(message) {
 function hideToast() {
   const toastEl = document.getElementById('system-toast');
   if (toastEl) toastEl.classList.add('hidden');
+}
+
+function scrollToVisitorForm() {
+  const formSection = document.getElementById('visitor-case-section');
+  const statementInput = document.getElementById('visitor-statement');
+  if (formSection) {
+    formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  if (statementInput) {
+    setTimeout(() => {
+      statementInput.focus({ preventScroll: true });
+    }, 450);
+  }
+}
+
+function insertPromptStarter(starterText) {
+  const textarea = document.getElementById('visitor-statement');
+  if (!textarea) return;
+  const current = textarea.value.trim();
+  textarea.value = current ? `${current}\n${starterText}` : starterText;
+  textarea.focus();
+  textarea.setSelectionRange(textarea.value.length, textarea.value.length);
 }
 
 function hasFirebaseConfigured() {
@@ -2462,11 +2517,15 @@ function initVisitorForm() {
     form.reset();
     clearCapturedPhoto();
 
-    if (syncResult.ok) {
-      feedback.textContent = `已建立病例 CASE #${nextOverallCaseNum}（${resolvedName}）並同步至雲端，3 分鐘內可於本裝置修改或刪除。`;
-    } else {
-      feedback.textContent = `已建立病例 CASE #${nextOverallCaseNum}（${resolvedName}），雲端連線異常，請確認 Firebase 測試規則權限。`;
-    }
+    const statusMsg = syncResult.ok
+      ? `已建立病例 CASE #${nextOverallCaseNum}（${resolvedName}）並同步至雲端。`
+      : `已建立病例 CASE #${nextOverallCaseNum}（${resolvedName}），雲端連線異常，已暫存於本機。`;
+
+    feedback.textContent = statusMsg;
+    showToast(statusMsg);
+
+    // 送出後自動開啟該觀眾的專屬診斷報告頁
+    showDetail(`visitor:${newCase.id}`);
   });
 }
 
