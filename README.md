@@ -528,7 +528,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
           </h2>
 
           <p class="text-xs text-gray-500">
-            同步收錄觀眾提交之個人焦慮病例（上傳後 3 分鐘內可於原裝置修改或刪除）
+            跨裝置同步收錄觀眾提交之個人焦慮病例（上傳後 3 分鐘內可於原裝置修改或刪除）
           </p>
         </div>
 
@@ -1001,7 +1001,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
         <blockquote
           id="detail-statement"
-          class="text-sm md:text-base text-gray-200 leading-relaxed font-sans italic border-l-2 border-emerald-500/60 pl-3.5 sm:pl-4 py-1"
+          class="text-sm md:text-base text-gray-200 leading-relaxed font-sans italic whitespace-pre-line border-l-2 border-emerald-500/60 pl-3.5 sm:pl-4 py-1"
         >
           "---"
         </blockquote>
@@ -1091,7 +1091,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            04. 現場參與
+            04. 現場觀眾的參與與延伸檔案
           </h3>
 
           <p class="text-gray-400">
@@ -1145,7 +1145,7 @@ const BASE_PARTICIPANTS = [
   {
     id: "01",
     name: "蘇Ｏ齊",
-    role: "參與者（本人） 01 號",
+    role: "代理呼吸員 01 號",
     target: "蘇Ｏ齊 (本體)",
     anxiety: "87.4% (極高)",
     birthDate: "2005-02-26",
@@ -1157,7 +1157,7 @@ const BASE_PARTICIPANTS = [
   {
     id: "02",
     name: "張Ｏ禎",
-    role: "參與者 02 號",
+    role: "代理呼吸員 02 號",
     target: "張Ｏ禎 (本體)",
     anxiety: "91.2% (極高)",
     birthDate: "2005-07-10",
@@ -1169,26 +1169,26 @@ const BASE_PARTICIPANTS = [
   {
     id: "03",
     name: "林Ｏ岑",
-    role: "參與者 03 號",
+    role: "代理呼吸員 03 號",
     target: "林Ｏ岑 (本體)",
     anxiety: "79.8% (高)",
     birthDate: "2005-06-09",
     imageUrl: "https://cdn.phototourl.com/member/2026-10-25-b70cd799-0bbf-4737-a890-d4c0962fe741.jpg",
     deviceImageUrl: "https://cdn.phototourl.com/member/2026-10-27-4e230bf1-0d8a-429f-b28d-9e4734ace26d.jpg",
-    signatureUrl: "https://cdn.phototourl.com/member/2026-11-21-b43405a6-4bdc-4097-af21-e71561c00a32.png",
+    signatureUrl: "",
     statement: "壓力來時，既要照常過日子，又要安撫腦中的聲音，悶得說不出口，像梅雨天關著窗的房間，連呼吸都潮濕沉重。"
   },
   {
     id: "04",
     name: "陳Ｏ騏",
-    role: "參與者 04 號",
+    role: "代理呼吸員 04 號",
     target: "陳Ｏ騏 (本體)",
     anxiety: "20.0%~101.0% ",
     birthDate: "2005-01-13",
     imageUrl: "https://cdn.phototourl.com/member/2026-11-12-7b3841fa-5cb3-4af4-a31d-fefcb0d22eb6.jpg",
     deviceImageUrl: "https://cdn.phototourl.com/member/2026-11-12-8b5daa41-c18f-4551-8ce9-0cd83800cb70.jpg",
     signatureUrl: "https://cdn.phototourl.com/member/2026-11-12-138664ec-ffa6-434b-9a84-e752704cabef.png",
-    statement: "檔案建立中，等待資料輸入..."
+    statement: "牆上的鐘\n像雨\n一滴，一滴\n淋濕了屋簷\n淋濕了窗。\n\n簷下輕輕微顫的鳥，\n一身洗褪了的灰，\n頸子藏起來，\n只剩一隻眼，\n還亮。\n\n\n雨絲細細\n將午後織成灰綢，\n總也剪不斷。\n\n\n慢慢\n等雨。"
   }
 ];
 
