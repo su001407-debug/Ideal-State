@@ -418,7 +418,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </button>
 </div>
 
-<div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 md:py-10 relative z-10">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 md:px-20 lg:px-28 py-7 md:py-10 relative z-10">
 
   <!-- HEADER -->
   <header class="border-b border-gray-800/70 pb-6 mb-8">
