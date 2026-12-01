@@ -396,6 +396,42 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
     grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
   }
 }
+
+.portal-shell {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* 電腦版整體等比例縮小，並將左右兩側留白調整為適中寬度 */
+@media (min-width: 768px) {
+  .portal-shell {
+    width: 100%;
+    max-width: 960px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    zoom: 0.84;
+  }
+}
+
+@media (min-width: 1024px) {
+  .portal-shell {
+    width: 100%;
+    max-width: 1040px;
+    zoom: 0.84;
+  }
+}
+
+@supports not (zoom: 0.84) {
+  @media (min-width: 768px) {
+    .portal-shell {
+      transform: scale(0.84);
+      transform-origin: top center;
+    }
+  }
+}
 </style>
 </head>
 
@@ -418,7 +454,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </button>
 </div>
 
-<div class="max-w-5xl mx-auto px-4 sm:px-6 md:px-20 lg:px-28 py-7 md:py-10 relative z-10">
+<div class="portal-shell py-7 md:py-10 relative z-10">
 
   <!-- HEADER -->
   <header class="border-b border-gray-800/70 pb-6 mb-8">
