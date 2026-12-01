@@ -233,7 +233,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 .archive-header-main {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 20px;
 }
 
 .archive-title-group {
@@ -248,14 +248,14 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   font-size: 10px;
   letter-spacing: .25em;
   color: #6b7280;
-  margin: 0 0 16px;
+  margin: 0 0 10px;
   padding: 0;
 }
 
 .archive-title {
   font-family: 'Noto Sans TC', sans-serif;
-  font-size: 64px !important;
-  line-height: 1.1;
+  font-size: 52px !important;
+  line-height: 1.08;
   letter-spacing: -.04em;
   font-weight: 700;
   color: #f3f4f6;
@@ -268,7 +268,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 }
 
 .archive-subtitle {
-  font-size: clamp(13px,1.3vw,18px);
+  font-size: clamp(12px,1.15vw,15px);
   line-height: 1.5;
   letter-spacing: .03em;
   color: #6b7280;
@@ -294,7 +294,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   flex-direction: column;
   align-items: flex-end;
   justify-content: flex-end;
-  gap: 20px;
+  gap: 16px;
   flex-shrink: 0;
 }
 
@@ -312,7 +312,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   font-size: 12px;
   line-height: 20px;
   min-height: 36px;
-  padding: 8px 16px;
+  padding: 7px 14px;
   white-space: nowrap;
 }
 
@@ -377,16 +377,23 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
 @media (max-width: 767px) {
   .archive-title {
-    font-size: 56px !important;
+    font-size: 48px !important;
   }
 
   .archive-subtitle {
-    font-size: clamp(12px,3.5vw,16px);
+    font-size: clamp(12px,3.5vw,15px);
   }
 
   .archive-right-column {
     align-items: flex-start;
     width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  #cards-container,
+  #visitor-cards-container {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
   }
 }
 </style>
@@ -411,10 +418,10 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </button>
 </div>
 
-<div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 md:py-14 relative z-10">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 md:py-10 relative z-10">
 
   <!-- HEADER -->
-  <header class="border-b border-gray-700/70 pb-8 mb-12">
+  <header class="border-b border-gray-800/70 pb-6 mb-8">
 
     <div class="archive-header-main">
 
@@ -466,20 +473,20 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </header>
 
   <!-- 首頁 -->
-  <main id="portal-view" class="space-y-14">
+  <main id="portal-view" class="space-y-12">
 
     <!-- 原始四位委託人檔案目錄 -->
-    <section class="space-y-8">
+    <section class="space-y-6">
 
-      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end border-b border-gray-800/60 pb-3 gap-4">
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-3">
 
-        <div class="space-y-1">
-          <h2 class="text-lg font-bold text-white tracking-wide">
+        <div>
+          <h2 class="text-lg font-bold text-white tracking-wide inline-block border-b border-gray-700/90 pb-2">
             委託人檔案目錄
           </h2>
 
-          <p class="text-xs text-gray-500">
-            無法忍受放空與無產出的罪惡感？可檢視 01–04 號委託人診斷，或點選右側前往登錄你的個人焦慮病例
+          <p class="text-xs text-gray-500 mt-2">
+            點擊個案卡片，檢視完整「臨床診斷報告與生命累積呼吸數據」，或前往下方登錄你的個人病例
           </p>
         </div>
 
@@ -487,7 +494,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
           <button
             type="button"
             onclick="scrollToVisitorForm()"
-            class="btn-neon px-3.5 py-1.5 rounded text-[11px] font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
+            class="btn-neon px-3 py-1.5 rounded text-[11px] font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
           >
             <span>✎ 登錄我的病例</span>
             <span>↓</span>
@@ -502,13 +509,13 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
       <div
         id="cards-container"
-        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5"
       ></div>
 
     </section>
 
     <!-- 現場觀眾病例獨立區塊 -->
-    <section class="border-t border-gray-800/80 pt-12 space-y-8">
+    <section class="border-t border-gray-800/80 pt-10 space-y-8">
 
       <div class="flex flex-wrap justify-between items-end border-b border-gray-800/60 pb-3 gap-3">
 
@@ -534,7 +541,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
       <div
         id="visitor-cards-container"
-        class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6"
+        class="grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-5"
       ></div>
 
       <!-- 現場觀眾病例登錄表單 -->
@@ -1144,7 +1151,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
 
   </div>
 
-  <footer class="border-t border-gray-800/60 mt-16 pt-6 text-center md:flex justify-between items-center text-xs text-gray-600 font-mono">
+  <footer class="border-t border-gray-800/60 mt-12 pt-5 text-center md:flex justify-between items-center text-xs text-gray-600 font-mono">
 
     <p>© SHAOQI SU. ALL RIGHTS RESERVED.</p>
 
