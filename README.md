@@ -466,49 +466,37 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
   </header>
 
   <!-- 首頁 -->
-  <main id="portal-view" class="space-y-12">
-
-    <!-- 現場觀眾無外框極簡指引（左右與垂直齊平對齊） -->
-    <section aria-label="現場觀展與參與指引" class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-2">
-
-      <div class="space-y-1.5 min-w-0 flex-1">
-        <div class="text-[10px] font-mono text-emerald-400 tracking-[0.18em]">
-          EXHIBITION BRIEFING / 現場觀展與參與指引
-        </div>
-        <p class="text-xs sm:text-sm text-gray-300 font-sans leading-relaxed">
-          無法忍受放空與沒有產出的罪惡感？本裝置透過氣動雕塑代替我們執行「純粹的呼吸」，將缺乏產出的空白時間合法化。你可以檢視 01–04 號委託人的焦慮診斷，或建立你的個人病例，將焦慮自白同步納入本展檔案庫。
-        </p>
-      </div>
-
-      <button
-        type="button"
-        onclick="scrollToVisitorForm()"
-        class="btn-neon w-full md:w-auto px-5 py-2.5 rounded text-xs font-mono inline-flex items-center justify-center gap-2 shrink-0 cursor-pointer"
-      >
-        <span>✎ 立即登錄我的病例</span>
-        <span>↓</span>
-      </button>
-
-    </section>
+  <main id="portal-view" class="space-y-14">
 
     <!-- 原始四位委託人檔案目錄 -->
     <section class="space-y-8">
 
-      <div class="flex justify-between items-end border-b border-gray-800/60 pb-3 gap-4">
+      <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end border-b border-gray-800/60 pb-3 gap-4">
 
-        <div>
+        <div class="space-y-1">
           <h2 class="text-lg font-bold text-white tracking-wide">
             委託人檔案目錄
           </h2>
 
           <p class="text-xs text-gray-500">
-           同步收錄觀眾提交個人焦慮病例（上傳後 3 分鐘內可於原裝置修改或刪除）
+            無法忍受放空與無產出的罪惡感？可檢視 01–04 號委託人診斷，或點選右側前往登錄你的個人焦慮病例
           </p>
         </div>
 
-        <span class="text-xs text-gray-600 font-mono shrink-0">
-          TOTAL: 04 CASES
-        </span>
+        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+          <button
+            type="button"
+            onclick="scrollToVisitorForm()"
+            class="btn-neon px-3.5 py-1.5 rounded text-[11px] font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
+          >
+            <span>✎ 登錄我的病例</span>
+            <span>↓</span>
+          </button>
+
+          <span class="text-xs text-gray-600 font-mono">
+            TOTAL: 04 CASES
+          </span>
+        </div>
 
       </div>
 
@@ -1088,7 +1076,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            01. 假期罪惡
+            01. 假期的罪惡感
           </h3>
 
           <p class="text-gray-400">
@@ -1112,11 +1100,11 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            03. 外包與邀請
+            03. 邀請與裝置代理
           </h3>
 
           <p class="text-gray-400">
-            我將這套機制發展成一項「為別人外包休息」的代理系統，並邀請另外三位同樣無法安心放空的參與者作為首批委託人加入。為了將「呼吸」視覺化，我採用氣動裝置搭配塑膠薄膜包裹雕塑，利用裝置抽氣與放氣的特性，模擬人頭套著塑膠袋呼吸時的膨脹與收縮，進而製造雕塑正在呼吸的錯覺。這件作品所呈現的，正是我為別人把「休息」做成外包的荒謬——因為我們四個人在現實裡都無法真正停下來，所以只能透過把自己的分身放進這套系統裡，製造一種「至少有東西在替我呼吸、替我浪費時間」的象徵性代償。正因為現實中永遠達不到，這個只會規律呼吸的代理裝置，才被我命名為《理想狀態》。
+            我邀請另外三位與我有相同經驗感受的人進入本次創作，作品由四件臉部雕塑組成，並將我與參與者的個人特徵（頭髮）剝離，僅留存五官結構。為了將「呼吸」視覺化，我採用氣動裝置搭配塑膠薄膜包裹雕塑，利用裝置抽氣與放氣的特性，模擬人頭套著塑膠袋呼吸時的膨脹與收縮，進而製造雕塑正在呼吸的錯覺。藉由這次的邀請參與，作品進一步延伸出四組系列檔案。這些檔案具體記錄了：本體與代理裝置的視覺對比、個案焦慮指數、自出生起算之生命累積總呼吸數估算，以及各自的「本體焦慮自白紀錄」，構成一份份完整的個人焦慮檔案與系統診斷報告。
           </p>
 
         </section>
@@ -1124,7 +1112,7 @@ input[type="date"].clinical-input::-webkit-date-and-time-value {
         <section class="space-y-1.5">
 
           <h3 class="text-emerald-500 font-mono font-bold text-xs">
-            04. 現場參與
+            04. 現場觀眾的參與與延伸檔案
           </h3>
 
           <p class="text-gray-400">
